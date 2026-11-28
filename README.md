@@ -1,3 +1,14 @@
+In my website project there is a new file hi-kids.js (same folder as index.html). It is self-contained: it adds a small animated kid (pop-up, wave or bob, and a speech bubble) to the top-right corner of the 4 program cards in the "Programs & Age Groups" section: Toddler Playgroup, Nursery Foundation, Kindergarten (LKG/UKG), Daycare & Creche.
+
+Do this and nothing else:
+1. Add <script src="hi-kids.js" defer></script> just before </body> in the page that has that section.
+2. Do NOT edit hi-kids.js, and do not change any existing text, colors, fonts, icons or card height.
+3. Open the site on desktop and on a 360px-wide mobile view and check that: the kid appears in the top-right of each of the 4 cards; the speech bubble does not cover the icon, age pill or title; and the card height has not increased.
+4. If a card is not detected, add data-hi-card="toddler", "nursery", "kindergarten" or "daycare" to that card's outer div. Do not change anything else.
+5. Tell me which files you changed.
+
+
+
 # Sn-nice
 TASK: Add small, lightweight "kids waving hi" animations to my existing "Programs & Age Groups" cards (Toddler Playgroup, Nursery Foundation, Kindergarten (LKG/UKG), Daycare & Creche). Do NOT redesign anything. Keep all existing text, fonts, colors, icons, spacing and card height exactly as they are.
 
@@ -5,7 +16,7 @@ ASSETS (I will place these in the project's images/assets folder; use whatever p
 - kid-wave.png : transparent PNG of one school kid waving (portrait, about 593x1107)
 - group.png : transparent PNG of a group of 7 school kids (landscape, about 1227x1008)
 If the images are large, create resized copies (kid ~300px wide, group ~500px wide, WebP) for faster loading.
-
+n
 PLACEMENT (the most important rule: NO extra space):
 - Every card has empty space on its top-right (beside the icon/age pill). Put the kid there, inside the card, using position:absolute so the card height does not change at all.
 - Make each card position:relative. Kid box: position:absolute; top:10px; right:14px; width:auto; height:96px on desktop, 72px on mobile (under 640px); overflow:hidden; pointer-events:none; z-index:1 (below text/buttons).
